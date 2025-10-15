@@ -1,0 +1,45 @@
+<section id="schedule">
+  <h2>Weekly Schedule For Me</h2>
+  <div class="days-container">
+    <div class="day-card">
+      <h3>Monday</h3>
+      <p>Math, English, Science, Course</p>
+    </div>
+    <div class="day-card">
+      <h3>Tuesday</h3>
+      <p>History, PE, Computer Science</p>
+    </div>
+    <div class="day-card">
+      <h3>Wednesday</h3>
+      <p>Math, Art, English, Course</p>
+    </div>
+    <div class="day-card">
+      <h3>Thursday</h3>
+      <p>Science, Music, History</p>
+    </div>
+    <div class="day-card">
+      <h3>Friday</h3>
+      <p>Math, PE, Computer Science</p>
+    </div>
+  </div>
+  <div class="the-weekend">
+    <div class="weekend-card">
+      <h2>Saturday</h2>
+      <p>Finish HW,Work out</p>
+    </div>
+    <div class="weekend-card">
+      <h2>Sunday</h2>
+      <p>Go out, Shopping, Cinema,</p>
+    </div> 
+    </div>
+    <div class="hobby-container">
+      <div class="hobby-card">
+      <h1>My Hobbies</h1>
+      <ul>
+        <li>Football</li>
+        <li>Cooking</li>
+        <li>Basketball</li>
+        <li>Playing videogames</li>
+      </ul>
+      </div>
+</section>
